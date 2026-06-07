@@ -67,9 +67,9 @@ $label = static function (string $code) use ($airports): string {
                     <?php endforeach; ?>
                 </div>
                 <div class="kpi-row">
-                    <div class="kpi"><b><?= $fmt($route['distance'], $route['metric']) ?></b>Total <?= $route['metric'] ?></div>
-                    <div class="kpi"><b><?= count($route['path']) - 1 ?></b>Hops</div>
-                    <div class="kpi"><b><?= count($route['visitedOrder']) ?></b>Nodes settled</div>
+                    <div class="kpi"><b>📈 <?= $fmt($route['distance'], $route['metric']) ?></b>Total <?= $route['metric'] ?></div>
+                    <div class="kpi"><b>🦘 <?= count($route['path']) - 1 ?></b>Hops</div>
+                    <div class="kpi"><b>📍 <?= count($route['visitedOrder']) ?></b>Nodes settled</div>
                 </div>
                 <p class="muted" style="font-size:12px;margin-top:8px">
                     Settle order: <span class="mono"><?= View::e(implode(' · ', $route['visitedOrder'])) ?></span>
@@ -99,10 +99,10 @@ $label = static function (string $code) use ($airports): string {
         <?php if (!empty($mst)): ?>
             <?php $k = $mst['kruskal']; $p = $mst['prim']; ?>
             <div class="section-gap kpi-row">
-                <div class="kpi"><b><?= $fmt($k['totalCost'], $mstMetric) ?></b>Kruskal total</div>
-                <div class="kpi"><b><?= $fmt($p['totalCost'], $mstMetric) ?></b>Prim total</div>
-                <div class="kpi"><b><?= count($k['edges']) ?></b>Links (V−1)</div>
-                <div class="kpi"><b><?= $k['connected'] ? 'Yes' : 'No' ?></b>Fully connected</div>
+                <div class="kpi"><b>📊 <?= $fmt($k['totalCost'], $mstMetric) ?></b>Kruskal total</div>
+                <div class="kpi"><b>📈 <?= $fmt($p['totalCost'], $mstMetric) ?></b>Prim total</div>
+                <div class="kpi"><b>🔗 <?= count($k['edges']) ?></b>Links (V−1)</div>
+                <div class="kpi"><b>✅ <?= $k['connected'] ? 'Yes' : 'No' ?></b>Fully connected</div>
             </div>
             <?php if (abs($k['totalCost'] - $p['totalCost']) < 0.001): ?>
                 <p class="muted" style="font-size:12px;margin:8px 0">✔ Both algorithms agree on the minimum total — as theory predicts for a connected graph.</p>

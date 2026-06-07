@@ -14,10 +14,10 @@ foreach ($passengers as $p) { $tierCounts[$p->tier]++; }
 </div>
 
 <div class="grid cols-4">
-    <div class="stat"><div class="n"><?= count($airports) ?></div><div class="l">Airports (graph nodes)</div></div>
-    <div class="stat"><div class="n"><?= count($flights) ?></div><div class="l">Direct flights (edges)</div></div>
-    <div class="stat"><div class="n"><?= count($passengers) ?></div><div class="l">Active bookings</div></div>
-    <div class="stat"><div class="n">5</div><div class="l">DSA phases implemented</div></div>
+    <div class="stat"><div class="n">🌍 <?= count($airports) ?></div><div class="l">Airports (graph nodes)</div></div>
+    <div class="stat"><div class="n">✈️ <?= count($flights) ?></div><div class="l">Direct flights (edges)</div></div>
+    <div class="stat"><div class="n">👥 <?= count($passengers) ?></div><div class="l">Active bookings</div></div>
+    <div class="stat"><div class="n">🧠 5</div><div class="l">DSA phases implemented</div></div>
 </div>
 
 <div class="grid cols-2 section-gap">

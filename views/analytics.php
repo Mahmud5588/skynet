@@ -85,9 +85,9 @@ $sortField = $sortField ?? 'departure';
             <div class="alert"><?= View::e($searchError) ?></div>
         <?php elseif (!empty($searchResult)): ?>
             <div class="kpi-row section-gap">
-                <div class="kpi"><b><?= count($searchResult['matches']) ?></b>Matches</div>
-                <div class="kpi"><b><?= $searchResult['comparisons'] ?></b>Char comparisons</div>
-                <div class="kpi"><b><?= $searchResult['manifestLength'] ?></b>Manifest length</div>
+                <div class="kpi"><b>🎯 <?= count($searchResult['matches']) ?></b>Matches</div>
+                <div class="kpi"><b>🔤 <?= $searchResult['comparisons'] ?></b>Char comparisons</div>
+                <div class="kpi"><b>📏 <?= $searchResult['manifestLength'] ?></b>Manifest length</div>
             </div>
             <?php if ($searchResult['matches'] === []): ?>
                 <div class="empty">No passenger name matched.</div>
