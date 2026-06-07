@@ -1,0 +1,4 @@
+# Raw OpenFlights dumps — only needed to regenerate the curated CSVs via
+# data/build.php. The curated data/*.csv files ARE committed so the app runs
+# (and deploys) out of the box.
+/data/raw/
